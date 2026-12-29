@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة json_stream للغة APL
 
 مكتبة json_stream للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `json_stream`.
